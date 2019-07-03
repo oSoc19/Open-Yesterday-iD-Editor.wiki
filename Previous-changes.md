@@ -1,4 +1,4 @@
-
+Your coach has some experience customizing iD. As he knew that would happen again, here are some pointers.
 
 ## Changes made for Anyways (v2)
 
