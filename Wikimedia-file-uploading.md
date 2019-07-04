@@ -4,7 +4,7 @@ WikiMedia runs on MediaWiki, so we can use the MediaWiki API.
 * WikiMedia Commons API Endpoint: https://commons.wikimedia.org/w/api.php
 
 Uploading a picture takes multiple requests.
-1. Authenticate/Login. We fall under the "bot" (non interactive tool) category, so we must use the "login" method described [here](https://www.mediawiki.org/wiki/API:Login). *
+1. Authenticate/Login. We fall under the "bot" (non interactive tool) category, so we must use the "login" method described [here](https://www.mediawiki.org/wiki/API:Login).
   1. On our WikiMedia account, generate a "bot" login & password credential. These are secret and shouldn't be committed to the GitHub.
   2. [Fetch a Login token](https://www.mediawiki.org/wiki/API:Tokens) (use type=login)
   3. Send the request by passing our bot username, password and the login token retrieved before.
