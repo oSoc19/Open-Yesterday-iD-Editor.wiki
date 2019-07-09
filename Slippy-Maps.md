@@ -375,7 +375,7 @@ We can also make it work with Overpass.
 We need to send queries to Overpass, read the data and add points on the map.
 The logic is quite simple, here's another self-contained, simple example.
 
-```
+```html
 <!DOCTYPE html>
 <html>
 
@@ -447,7 +447,7 @@ The logic is quite simple, here's another self-contained, simple example.
     // Only handle the result if the request has been completed
     if(this.readyState != 4) 
       return;
-
+    // 200 is "ok", anything else is probably an error.
     if(this.status === 200)
       L.geoJSON(getGeoJSONObjectfromJSONString(this.responseText)).addTo(map);
     else
